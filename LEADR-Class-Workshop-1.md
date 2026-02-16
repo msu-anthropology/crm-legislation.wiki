@@ -75,4 +75,28 @@ Now that each of you have a copy of the repository on your computer, you can sta
             * Enter a commit message like “creating project folder”
             * click the blue **Commit to main** button
             * click the **Push** button that appears at the bottom
-              * _[troubleshoot: Try restarting vs code & GH Desktop. Put a red sticky note up if this doesn’t work.]_
+              * _[troubleshoot: Try restarting vs code & GH Desktop. Put a sticky note up if this doesn’t work.]_
+2. (B) Partner B will now edit project-name.html (this is all Partner B):
+        1. In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
+            * Click the Fetch button located at the bottom-right
+            * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
+        2. Now, navigate to your newly appeared project-name folder, and click on project-name.html.
+            * Notice the `<body>` section that begins at line 22
+            * In the `<body>` section, you will change the text (italicized here) in between the following tags with any new information you know (at the very least you can change the authors):
+            * `<h1>Subject Title</h1>`
+            * `<h3>Community Name</h3>`
+            * `<h4>Authors</h4>`
+        3. Partner B will also push their changes in the Git tab:
+            * **SAVE!** - git will not notice your changes unless you save them!
+            * **Fetch & Pull** any changes - still a good habit. Pull should not appear since you’ve already pulled changes. 
+              * ( In the future, it’s a good idea to coordinate what sections you are working on and when changes are being submitted in order to avoid conflicts!
+            * Click **Stage All** next to your unstaged changes
+            * Enter a commit message with something like “editing project HTML”
+            * Click the blue **Commit to Main** button
+            * Click the Push button that appears at the bottom
+    3. (A & B) You can both now check to see if your repository is updated by checking the code on github.com, checking out the GitHub Pages link you made, or by opening your HTML file on your computer. 
+        * Go to your GitHub Pages link, or replace the relevant information in the following link to see what your web page looks like on GitHub Pages (add your semester and year in place of "xxxx", replace “project-name” twice, and don’t forget “.html” at the end): `https://username(A).github.io/crm-legislation-xxxx/sites/project-name/project-name.html`
+        * You can also open your project's html using your web browser. We recommend checking most of your work using this method. 
+            1. You should be able to find your project file in your documents folder: documents -> GitHub -> Cultural Resource Management Legislation -> projects folder -> “project-name” folder -> project-name.html
+            2. You should be able to right click and open this file using your standard browser. This will usually allow you to see local, SAVED changes made to the file immediately.  
+    4. You can see the new changes from Partner B are reflected on the GitHub.com repository, but Partner A will still need to **fetch** and **pull** the changes made by partner B to see the changes in their local repository. Partner A should do that now.
