@@ -12,4 +12,10 @@ When you're working on your project for this class you will primarily be making 
 
 * After pulling your changes, open the repository in visual studio code. 
 
-2. <strong>Make Changes</strong>: Edit your HTML page, and photos however you want! The visual studio code text editor should let you know if any changes have been made to your file both by highlighting the line of code that has changed, and by adding a blue dot to the tab.
+2. <strong>Make Changes</strong>: Edit your HTML page, and photos however you want! The visual studio code text editor should let you know if any changes have been made to your file both by highlighting the line of code that has changed, and by adding a blue shaded box at the beginning of the line. Once you hit save [cntrl/command + s] the title of the page will change color and an "M" will appear next to the file you modified. 
+
+<img width="1058" height="448" alt="Screenshot 2026-02-16 at 13 04 57" src="https://github.com/user-attachments/assets/61e4ebab-c692-4530-9d88-645544bcebf8" />
+
+
+
+
