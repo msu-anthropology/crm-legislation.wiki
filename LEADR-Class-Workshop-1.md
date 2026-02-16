@@ -10,34 +10,37 @@ For this project, you and your partner(s) will be creating a code repository tha
 
 1. Go to [GitHub.com](github.com)
 2. Search for crm-legislation-ss26 in the search bar at the top left
-3. This should bring you to our master repo: msu-anthropology/crm-legislation-ss26
- - Explain:
-   - Code: The main page of your repo 
-   - Wiki: A Wiki for this project is available in this tab
- - This is a convenient place to start troubleshooting. 
-   - [Troubleshoot: The Wiki for this project will only be available on the main msu-anthropology repository, and not your individually created repos]
-4. Fork your repo (<strong>Decide who is partner A and who is(are) partner B</strong>). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
- - (A) In the top right hand corner of the repo, press the Fork button
-   - This should create a new forked repo named: “(A)username/crm-legislation-ss26”
-   - Underneath it will state: forked from msu-anthropology/crm-legislation-ss26
-     - _Tip: You can click on this to to get back to the original repo_
+3. You should be able to click on the repository name to get to its main page where there are 2 especially important tabs:  
+    * **Code**: The Code tab is the main page of a repo where you can see all of the files and folders that make up the digital project. 
+    * **Wiki**: The Wiki tab often provides useful information developers want you to know. The wiki tab in **msu-anthropology/indian-country-xxxx** links to the original Indian Country's Wiki, where there is a lot of useful information for working in this project. This is a convenient place to start looking for answers to any questions you may have. 
+      * [_Tip: The Wiki for this project will only be available on the [Main Indian Country Repository](https://github.com/msu-anthropology/indian-country/wiki), and not your individual repository. Your repository's wiki will be empty unless you add something to it yourself._]
+    * **Settings**: This third tab will only be visible to the owner of the repository, so will only be visible to Partner A in the repository that your group is about to fork. It is here that you can adjust many administrative tasks for your repo, such as inviting collaborators or putting your code on the web through GitHub Pages.
+4. Fork your repo (**must decide who is Partner A (A) and who is/are partner B (B) at this point**). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
+    1. (A) In the top right hand corner of the repo, press the Fork button
+    2. This should create a new forked repo named: “_(A)username_/crm-legislation-ss26”
+    * Underneath your repo's name, it will state that it was forked from your semester's msu-anthropology/crm-legislation-ss26
+       * [_Tip: you can click on this to to get back to your class's repo_]
+5. (A) The repository owner will add any collaborators (give your group members permission to work in the repo)
+    1. (A) Go to **Settings** [_remember only Partner A will have access to settings_]
+    2. (A) Go to the **Manage access** tab 
+    3. (A) Click the green **Add people** button 
+    4. (A) Search for your teammate’s GitHub username and add them to your repository.
+    5. (B) Partner B(s) should get a notification in their email (check your junk folder) asking them to join the repo - accept the notification
+    6. Now all teammates are able work with the repository (partner A will be able to tell if the link was accepted by checking the **collaborator** tab (refresh the page))
+6. (A) The repository owner will then set up GitHub Pages. 
+    1. Go to **Settings** 
+    2. Go to the **pages** tab towards the bottom
+    3. Change the source from _None_ to _main_ **not** gh-pages
+    4. Don’t change anything else, and click the **Save** button. A link should automatically be created for a website showing <u>your</u> forked repository (takes a while to update). Put this URL in the description of your repository for easy access. 
+7. (A & B) Both Partners should now clone the new repository to their local computer
+    1. Go to the **Code** tab
+    2. Click the green **Code** button and select **Open with GitHub Desktop** 
+    3. Follow any prompts to open GitHub Desktop, not ZIP 
 
-
-(A) Add a collaborator (Give your group members permission to work in the repo)
-(A) Go to <Settings> 
-[Remember, only partner A will have access to settings]
-(A) Go to the <collaborator> tab to the left of the page
-(A) Click the green <Invite teams or people> button 
-(A)Search for your teammate’s GitHub username and add them
-(B) Partner B(s) should get a notification in their email (check your junk folder) asking them to join the repo - accept the notification
-Now all teammates are able work with the repository
-(A) Partner A will be able to tell if the link was  accepted by checking the <collaborator> tab (refresh the page)
-(A) The repository owner will then set up GitHub Pages.
-Go to <Settings> 
-Scroll down to the “GitHub Pages:” section
-Change the source to main branch (not gh-pages)
-This should automatically  save & create a link to the website for the forked repository you have created (takes a while to update). 
-(A & B) Both Partners Clone the new repository owned by Partner A to their local computer
-Go to the <Code> tab
-Choose Open with GitHub desktop, not ZIP
+## _Part B - GitHub Desktop_
+1. Your GitHub Desktop application should automatically open after opening it with github.com
+2. Familiarize yourself with the application
+    * **Fetch Origin** - clicking makes sure that you’re working in the most current form of your forked repo – good for avoiding conflicts
+    * **Changes & History** - lets you keep track of current differences in your local repository from the online repository, as well as the history of those changes.
+    * **Current Repository** - shows the current repository you are working in. There should only be the repository you just cloned, unless you have worked in GitHub before. 
 
