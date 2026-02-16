@@ -9,3 +9,7 @@ When you're working on your project for this class you will primarily be making 
 1. <strong>Pull Origin</strong>: click the pull origin button either in the console in GitHub Desktop or at the top right of the window. If there are any differences between your repository and the github.com repository, then the pull button will be highlighted. Pull those changes onto your computer before you begin working.
 
 <img width="960" height="355" alt="Screenshot 2026-02-16 at 12 57 21" src="https://github.com/user-attachments/assets/9020d837-beb4-4df3-b835-5519b08d69c6" />
+
+* After pulling your changes, open the repository in visual studio code. 
+
+2. <strong>Make Changes</strong>: Edit your HTML page, and photos however you want! The visual studio code text editor should let you know if any changes have been made to your file both by highlighting the line of code that has changed, and by adding a blue dot to the tab.
