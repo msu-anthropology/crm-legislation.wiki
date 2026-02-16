@@ -11,11 +11,11 @@ For this project, you and your partner(s) will be creating a code repository tha
 1. Go to [GitHub.com](github.com)
 2. Search for crm-legislation-ss26 in the search bar at the top left
 3. This should bring you to our master repo: msu-anthropology/crm-legislation-ss26
-* Explain:
-* <Code>: The main page of your repo 
- + <Wiki>:  A Wiki for this project is available in this tab
- + This is a convenient place to start troubleshooting. 
-  + [Troubleshoot: The Wiki for this project will only be available on the main msu-anthropology repository, and not your individually created repos]
+- Explain:
+  - <Code>: The main page of your repo 
+  - <Wiki>:  A Wiki for this project is available in this tab
+- This is a convenient place to start troubleshooting. 
+  - [Troubleshoot: The Wiki for this project will only be available on the main msu-anthropology repository, and not your individually created repos]
 4. Fork your repo (<strong>Decide who is partner A and who is(are) partner B</strong>). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
 * (A) In the top right hand corner of the repo, press the Fork button
 * This should create a new forked repo named: “(A)username/crm-legislation-ss26”
