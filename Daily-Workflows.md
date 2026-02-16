@@ -16,6 +16,12 @@ When you're working on your project for this class you will primarily be making 
 
 <img width="1058" height="448" alt="Screenshot 2026-02-16 at 13 04 57" src="https://github.com/user-attachments/assets/61e4ebab-c692-4530-9d88-645544bcebf8" />
 
+3. <strong>Pull Origin Again</strong>: After you have finished making changes to your local repository, pull origin again. This is good practice for avoiding accidentally conflicting with changes your partner is making while working at the same time. Conflicts happen but this is how you avoid most of them. 
+
+4. <strong>Stage and Commit Changes</strong>: Stage the changes that you want to commit. Changes can be staged individually by clicking on them, or you can stage all of them at once in the default area on GitHub Desktop. Now you'll want to write a message to go along with your changes. This is why you may want to commit only a few changes at a time so that you can write a different message for different changes. Try to be descriptive with you commit message. After writing a commit message, you can press the commit button to finally get your changes, and other details ready to send to your repository.
+* Commit Message: It is important that your commit messages adequately describe your reasoning for your changes. One of the greatest assets of GitHub is your ability to go back into the history of your code, and see why certain changes were made.
+
+<img width="964" height="661" alt="Screenshot 2026-02-16 at 13 06 21" src="https://github.com/user-attachments/assets/d8d4b870-4cc9-4ef6-a1fb-7ce4c230c072" />
 
 
 
