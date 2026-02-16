@@ -29,5 +29,20 @@ When you're working on your project for this class you will primarily be making 
 
 ## Conflicts
 
+The main purpose of this workflow is to avoid conflicts with your partner when you are both making changes to the same document (e.g. your project's HTML). If you both make changes to the same line of code without pulling changes onto your computer, then GitHub will tell you there is a conflict. If you do run into a conflict then you will need to:
+
+1. <strong>Discard Your Changes</strong>: make sure that you first save your work in another file (like a google doc). Then delete the conflicting changes by right-clicking on the conflicting changes in the git panel, and selecting Discard Changes.
+
+<img width="965" height="662" alt="Screenshot 2026-02-16 at 13 16 35" src="https://github.com/user-attachments/assets/67172e69-a903-4cb7-acef-083e03f44432" />
+
+* You will likely have to undo your commit, this button will appear under the commit button when you're ready to push. 
+
+<img width="427" height="273" alt="Screenshot 2026-02-16 at 13 16 44" src="https://github.com/user-attachments/assets/52466d06-173f-4751-b0b2-3ec71b3c3032" />
+
+2. <strong>Pull Origin</strong>: Fetch and pull the changes that your partner(s) made to bring your repository up to date.
+
+3. <strong>Reapply Your Changes</strong>: Now you can reapply the changes that you saved earlier into the file. Be careful not to overwrite your partner's hard work, however! This is why communication is very important!
+
+
 
 
