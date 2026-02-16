@@ -6,3 +6,4 @@ When you're working on your project for this class you will primarily be making 
 
 <img width="804" height="454" alt="Screenshot 2026-02-16 at 12 55 42" src="https://github.com/user-attachments/assets/ed862ce7-d2f1-4523-b8fe-d4c64bfa4175" />
 
+1. <strong>Fetch & Pull</strong>: click the fetch button at the bottom right of the Atom Window. If there are any differences between your repository and the github.com repository, then the fetch button will change into a pull button. Pull those changes onto your computer before you begin working.
