@@ -6,4 +6,6 @@ When you're working on your project for this class you will primarily be making 
 
 <img width="804" height="454" alt="Screenshot 2026-02-16 at 12 55 42" src="https://github.com/user-attachments/assets/ed862ce7-d2f1-4523-b8fe-d4c64bfa4175" />
 
-1. <strong>Fetch & Pull</strong>: click the fetch button at the bottom right of the Atom Window. If there are any differences between your repository and the github.com repository, then the fetch button will change into a pull button. Pull those changes onto your computer before you begin working.
+1. <strong>Pull Origin</strong>: click the pull origin button either in the console in GitHub Desktop or at the top right of the window. If there are any differences between your repository and the github.com repository, then the pull button will be highlighted. Pull those changes onto your computer before you begin working.
+
+<img width="960" height="355" alt="Screenshot 2026-02-16 at 12 57 21" src="https://github.com/user-attachments/assets/9020d837-beb4-4df3-b835-5519b08d69c6" />
