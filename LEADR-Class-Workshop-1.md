@@ -37,10 +37,16 @@ For this project, you and your partner(s) will be creating a code repository tha
     2. Click the green **Code** button and select **Open with GitHub Desktop** 
     3. Follow any prompts to open GitHub Desktop, not ZIP 
 
-## _Part B - GitHub Desktop_
+## Part B - GitHub Desktop
 1. Your GitHub Desktop application should automatically open after opening it with github.com
 2. Familiarize yourself with the application
     * **Fetch Origin** - clicking makes sure that you’re working in the most current form of your forked repo – good for avoiding conflicts
     * **Changes & History** - lets you keep track of current differences in your local repository from the online repository, as well as the history of those changes.
     * **Current Repository** - shows the current repository you are working in. There should only be the repository you just cloned, unless you have worked in GitHub before. 
+3. Make sure that visual studio code is the default text editor
+    * **PC**: File -> Options -> Advanced -> External Editor set to visual studio code
+    * **MAC**: Github Desktop -> Preferences -> integrations -> External Editor set to visual studio code
+    * Don't forget to save this setting
+4. Click the **Open in Visual Studio Code** button while in your repository
 
+## Part C - Workflow in Visual Studio Code
