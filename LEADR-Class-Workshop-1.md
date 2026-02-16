@@ -76,7 +76,7 @@ Now that each of you have a copy of the repository on your computer, you can sta
             * click the blue **Commit to main** button
             * click the **Push** button that appears at the bottom
               * _[troubleshoot: Try restarting vs code & GH Desktop. Put a sticky note up if this doesn’t work.]_
-2. (B) Partner B will now edit project-name.html (this is all Partner B):
+    2. (B) Partner B will now edit project-name.html (this is all Partner B):
         1. In order to edit the folder and files created by partner A, you will have to pull what they did onto your computer:
             * Click the Fetch button located at the bottom-right
             * If the changes from before were pushed correctly, then the Fetch button should change to Pull this time. Click Pull. 
