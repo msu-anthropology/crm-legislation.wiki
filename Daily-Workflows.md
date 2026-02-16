@@ -23,5 +23,11 @@ When you're working on your project for this class you will primarily be making 
 
 <img width="964" height="661" alt="Screenshot 2026-02-16 at 13 06 21" src="https://github.com/user-attachments/assets/d8d4b870-4cc9-4ef6-a1fb-7ce4c230c072" />
 
+5. <strong>Push</strong>: Once everything is ready, you can push your changes to the github.com repository where your partner will have to pull those changes onto their own computer. 
+
+<img width="960" height="659" alt="Screenshot 2026-02-16 at 13 16 18" src="https://github.com/user-attachments/assets/e307a25c-12c0-4c10-87ca-93cb03693bc2" />
+
+## Conflicts
+
 
 
