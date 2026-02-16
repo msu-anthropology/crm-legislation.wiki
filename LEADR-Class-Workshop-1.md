@@ -100,3 +100,10 @@ Now that each of you have a copy of the repository on your computer, you can sta
             1. You should be able to find your project file in your documents folder: documents -> GitHub -> Cultural Resource Management Legislation -> projects folder -> “project-name” folder -> project-name.html
             2. You should be able to right click and open this file using your standard browser. This will usually allow you to see local, SAVED changes made to the file immediately.  
     4. You can see the new changes from Partner B are reflected on the GitHub.com repository, but Partner A will still need to **fetch** and **pull** the changes made by partner B to see the changes in their local repository. Partner A should do that now.
+
+### Part D - Create a codecademy.com Account
+Now that you have a better understanding of the GitHub workflow, we can shift gears to learning how to write in HTML 
+1. Create an account for codecademy.com 
+2. Search for the following course in codecademy.com: Introduction to HTML
+    * Run through the first lesson (16 exercises) of this course
+      * Feel free to continue the course if you want to learn more!
