@@ -17,7 +17,7 @@ For this project, you and your partner(s) will be creating a code repository tha
     * **Settings**: This third tab will only be visible to the owner of the repository, so will only be visible to Partner A in the repository that your group is about to fork. It is here that you can adjust many administrative tasks for your repo, such as inviting collaborators or putting your code on the web through GitHub Pages.
 4. Fork your repo (**must decide who is Partner A (A) and who is/are partner B (B) at this point**). Partner A will be the owner of the repository, which means they’ll be responsible for a few tasks Partner B will be unable to perform such as the Settings, Pull Requests, etc.
     1. (A) In the top right hand corner of the repo, press the Fork button
-    2. This should create a new forked repo named: “_(A)username_/crm-legislation-ss26”
+    2. This should create a new forked repo named: “_(A)username_/crm-legislation-ss26_”
     * Underneath your repo's name, it will state that it was forked from your semester's msu-anthropology/crm-legislation-ss26
        * [_Tip: you can click on this to to get back to your class's repo_]
 5. (A) The repository owner will add any collaborators (give your group members permission to work in the repo)
