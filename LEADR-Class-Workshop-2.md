@@ -88,5 +88,3 @@ With this in mind, and from what you have learned from your codeacademy.com less
     * WARNING – this is generally not considered “best practice” for creating web pages. Additionally, although the text will automatically adjust around the image, there may be a slight space between the lines of text where the image code lives
 * If the image and text align awkwardly, try changing the size of the figure or adding/deleting text to make it more appealing 
  
-## Example of Written Code, and how it Appears on a Web Page.
-The following images show first an example of how some code might be written for an HTML essay like the one you will be writing, and then an image of how the web page appears displaying that code. Notice how the tags and CSS are telling the web page to display the content. Also notice where text that you enter into the code shows up on the web page. 
